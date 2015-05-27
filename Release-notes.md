@@ -1,8 +1,10 @@
 ## Eventuate 0.2
 
-Eventuate 0.2 is work in progress.
+Eventuate 0.2 is work in progress. All tickets of this release are listed [here](https://github.com/RBMHTechnology/eventuate/issues?q=milestone%3A0.2+is%3Aclosed).
 
-- [closed tickets](https://github.com/RBMHTechnology/eventuate/issues?q=milestone%3A0.2+is%3Aclosed)
+### New features
+
+...
 
 ### Breaking changes 
 
@@ -23,6 +25,8 @@ Eventuate 0.2 is work in progress.
 
   Before, Eventuate's `reference.conf` predefined `akka.actor.provider` and `akka.remote.enabled-transports` which is no longer the case. Akka Remoting settings are only necessary if [replicated event logs](http://rbmhtechnology.github.io/eventuate/reference/event-log.html#replicated-event-log) are used.
 
+- The recovery completion hook of `EventsourcedActor` and `EventsourcedView` has been renamed from `recovered()` to `onRecovered()`. 
+
 ## Eventuate 0.1
 
-- [closed tickets](https://github.com/RBMHTechnology/eventuate/issues?q=milestone%3A0.1+is%3Aclosed)
+All tickets of this release are listed [here](https://github.com/RBMHTechnology/eventuate/issues?q=milestone%3A0.1+is%3Aclosed).

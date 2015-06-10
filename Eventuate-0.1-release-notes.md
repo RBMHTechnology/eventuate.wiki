@@ -1,0 +1,1 @@
+All tickets closed in this release are listed [here](https://github.com/RBMHTechnology/eventuate/issues?q=milestone%3A0.1+is%3Aclosed).

@@ -1,13 +1,15 @@
+### Closed tickets
+
 All tickets closed in [this release](https://github.com/RBMHTechnology/eventuate/tree/v-0.2) are listed [here](https://github.com/RBMHTechnology/eventuate/issues?q=milestone%3A0.2+is%3Aclosed).
 
-### New features
+#### New features
 
 - [Cassandra storage backend](http://rbmhtechnology.github.io/eventuate/reference/event-log.html#cassandra-storage-backend) for event logs.
 - [Snapshot capturing and storage](http://rbmhtechnology.github.io/eventuate/reference/event-sourcing.html#snapshots) for event-sourced actors and views.
 - [Custom snapshot serialization](http://rbmhtechnology.github.io/eventuate/reference/event-sourcing.html#custom-snapshot-serialization).
 - [Example application](http://rbmhtechnology.github.io/eventuate/example-application.html) can now save and recover from order snapshots.
 
-### Enhancements
+#### Enhancements
 
 - Replication fault-tolerance enhancements.
 - Replication now working with [NAT](http://de.wikipedia.org/wiki/Network_Address_Translation) (using Akka 2.4-M1).
@@ -50,8 +52,8 @@ All tickets closed in [this release](https://github.com/RBMHTechnology/eventuate
 
 ### Contributors
 
-Many thanks to all contributors:
+Many thanks to all [contributors](https://github.com/RBMHTechnology/eventuate/graphs/contributors), especially
 
-- [Magnus Eklund](https://github.com/maekl) for fixing [#63](https://github.com/RBMHTechnology/eventuate/issues/63)
+- [Magnus Eklund](https://github.com/maekl) for fixing [#63](https://github.com/RBMHTechnology/eventuate/issues/63).
 - [Michał Fijołek](https://github.com/fijolekProjects) for working on [#53](https://github.com/RBMHTechnology/eventuate/pull/53).
 - [Volker Stampa](https://github.com/volkerstampa) for writing an [Eventuate activator template](https://www.typesafe.com/activator/template/akka-eventuate-scala).

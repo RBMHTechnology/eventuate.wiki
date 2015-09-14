@@ -1,4 +1,4 @@
-- [Eventuate 0.4](https://github.com/RBMHTechnology/eventuate/wiki/Eventuate-0.4-release-notes) (WIP)
+- Further releases are tracked [here](https://github.com/RBMHTechnology/eventuate/releases).
 - [Eventuate 0.3](https://github.com/RBMHTechnology/eventuate/wiki/Eventuate-0.3-release-notes)
 - [Eventuate 0.2](https://github.com/RBMHTechnology/eventuate/wiki/Eventuate-0.2-release-notes)
 - [Eventuate 0.1](https://github.com/RBMHTechnology/eventuate/wiki/Eventuate-0.1-release-notes)

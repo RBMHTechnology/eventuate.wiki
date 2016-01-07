@@ -34,6 +34,7 @@ All tickets closed in [this release](https://github.com/RBMHTechnology/eventuate
 ### Bug fixes
 
 - Disaster recovery of endpoints terminates too early (#152)
+- [User stash operations](http://rbmhtechnology.github.io/eventuate/reference/event-sourcing.html#command-stashing) do not work properly (#182)
 
 ### Dependency upgrades
 

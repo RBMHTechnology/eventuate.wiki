@@ -18,6 +18,7 @@ All tickets closed in [this release](https://github.com/RBMHTechnology/eventuate
 
 ### Enhancements
 
+- Detailed [failure handling](http://rbmhtechnology.github.io/eventuate/reference/event-sourcing.html#failure-handling) section added to the [reference documentation](http://rbmhtechnology.github.io/eventuate/reference.html).
 - Batching of replication and processor writes (#136)
 - Improve failure handling in Cassandra event log (#138 and #139)
 - Protobuf compilation during build (#72)
@@ -33,6 +34,7 @@ All tickets closed in [this release](https://github.com/RBMHTechnology/eventuate
 
 ### Bug fixes
 
+- `CassandraEventLog` fails in [eventuate-chaos](https://github.com/RBMHTechnology/eventuate-chaos/) test scenarios (#174)
 - Disaster recovery of endpoints terminates too early (#152)
 - [User stash operations](http://rbmhtechnology.github.io/eventuate/reference/event-sourcing.html#command-stashing) do not work properly (#182)
 

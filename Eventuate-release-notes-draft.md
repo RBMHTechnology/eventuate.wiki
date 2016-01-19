@@ -15,6 +15,7 @@ All tickets closed in [this release](https://github.com/RBMHTechnology/eventuate
     - [Cassandra storage backend](http://rbmhtechnology.github.io/eventuate/reference/event-log.html#cassandra-storage-backend)
 - [`onEvent` automatically called after successful `persist`](http://rbmhtechnology.github.io/eventuate/reference/event-sourcing.html#command-handler) (#93)
 - [Logical and physical deletion of events](http://rbmhtechnology.github.io/eventuate/reference/event-log.html#deleting-events) (#91)
+- Recovery completion handler as described in [state recovery](http://rbmhtechnology.github.io/eventuate/reference/event-sourcing.html#state-recovery) (#108).
 
 ### Enhancements
 
@@ -79,6 +80,7 @@ All tickets closed in [this release](https://github.com/RBMHTechnology/eventuate
 
     An actor that does not extend `ConditionalRequests` throws a `ConditionalRequestException` if it receives a `ConditionalRequest`. In earlier versions, conditional requests have been accepted by event-sourced actors and views by default. For further details, see section [Conditional requests](http://rbmhtechnology.github.io/eventuate/user-guide.html#conditional-requests) in the user guide.
 
+- Method `onRecovered(): Unit` of `EventsourcedView` changed to `onRecovery: Handler[Unit]` (#108)
 - `BatchingEventLog` renamed to `BatchingLayer`
 - `ReplicationProtocol.GetTimeTracker` renamed to `ReplicationProtocol.GetEventLogClock`
 - `ReplicationProtocol.GetTimeTrackerSuccess` renamed to `ReplicationProtocol.GetEventLogClockSuccess`

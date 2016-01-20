@@ -15,13 +15,15 @@ All tickets closed in [this release](https://github.com/RBMHTechnology/eventuate
     - [Cassandra storage backend](http://rbmhtechnology.github.io/eventuate/reference/event-log.html#cassandra-storage-backend)
 - [`onEvent` automatically called after successful `persist`](http://rbmhtechnology.github.io/eventuate/reference/event-sourcing.html#command-handler) (#93)
 - [Logical and physical deletion of events](http://rbmhtechnology.github.io/eventuate/reference/event-log.html#deleting-events) (#91)
-- Recovery completion handler as described in [state recovery](http://rbmhtechnology.github.io/eventuate/reference/event-sourcing.html#state-recovery) (#108).
+- [Handler-specific behavior stacks](http://rbmhtechnology.github.io/eventuate/reference/event-sourcing.html#behavior-changes) (#90)
+- Recovery completion handler as described in [state recovery](http://rbmhtechnology.github.io/eventuate/reference/event-sourcing.html#state-recovery) (#108)
 
 ### Enhancements
 
-- Detailed [failure handling](http://rbmhtechnology.github.io/eventuate/reference/event-sourcing.html#failure-handling) section added to the [reference documentation](http://rbmhtechnology.github.io/eventuate/reference.html).
-- Batching of replication and processor writes (#136)
+- Detailed [failure handling](http://rbmhtechnology.github.io/eventuate/reference/event-sourcing.html#failure-handling) section added to the [reference documentation](http://rbmhtechnology.github.io/eventuate/reference.html)
 - Improve failure handling in Cassandra event log (#138 and #139)
+- Stop event-sourced actors if their event log is stopped (#191)
+- Batching of replication and processor writes (#136)
 - Protobuf compilation during build (#72)
 - Command handlers can now be defined as 
     - `def onCommand = { ... }` instead of 
@@ -37,7 +39,7 @@ All tickets closed in [this release](https://github.com/RBMHTechnology/eventuate
 
 - `CassandraEventLog` fails in [eventuate-chaos](https://github.com/RBMHTechnology/eventuate-chaos/) test scenarios (#174)
 - Disaster recovery of endpoints terminates too early (#152)
-- [User stash operations](http://rbmhtechnology.github.io/eventuate/reference/event-sourcing.html#command-stashing) do not work properly (#182)
+- [Command stashing](http://rbmhtechnology.github.io/eventuate/reference/event-sourcing.html#command-stashing) does not work properly (#182)
 
 ### Dependency upgrades
 

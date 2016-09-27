@@ -1,3 +1,7 @@
+## 27.09.2016
+
+https://travis-ci.org/RBMHTechnology/eventuate/builds/163089992#L1806
+
 ## 20.09.2016
 ```
 [info] EventsourcedProcessorIntegrationSpecLeveldb:

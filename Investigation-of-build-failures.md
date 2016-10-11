@@ -3,23 +3,6 @@
 https://travis-ci.org/RBMHTechnology/eventuate/builds/163089992#L1806
 
 ## 20.09.2016
-```
-[info] EventsourcedProcessorIntegrationSpecLeveldb:
-[info] A StatefulProcessor
-[info] - must write processed events to a target log and recover from scratch *** FAILED ***
-[info]   java.lang.AssertionError: assertion failed: expected a, found d
-[info]   at scala.Predef$.assert(Predef.scala:165)
-[info]   at akka.testkit.TestKitBase$class.expectMsg_internal(TestKit.scala:350)
-[info]   at akka.testkit.TestKitBase$class.expectMsg(TestKit.scala:326)
-[info]   at akka.testkit.TestKit.expectMsg(TestKit.scala:734)
-[info]   at com.rbmhtechnology.eventuate.EventsourcedProcessorIntegrationSpec$$anonfun$1$$anonfun$apply$mcV$sp$1.apply$mcV$sp(EventsourcedProcessorIntegrationSpec.scala:140)
-[info]   at com.rbmhtechnology.eventuate.EventsourcedProcessorIntegrationSpec$$anonfun$1$$anonfun$apply$mcV$sp$1.apply(EventsourcedProcessorIntegrationSpec.scala:117)
-[info]   at com.rbmhtechnology.eventuate.EventsourcedProcessorIntegrationSpec$$anonfun$1$$anonfun$apply$mcV$sp$1.apply(EventsourcedProcessorIntegrationSpec.scala:117)
-[info]   at org.scalatest.Transformer$$anonfun$apply$1.apply(Transformer.scala:22)
-[info]   at org.scalatest.Transformer$$anonfun$apply$1.apply(Transformer.scala:22)
-[info]   at org.scalatest.OutcomeOf$class.outcomeOf(OutcomeOf.scala:85)
-[info]   ...
-```
 
 ```
 [info] EventsourcedActorThroughputSpecLeveldb:

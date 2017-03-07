@@ -36,6 +36,10 @@ Instead of providing a proprietary backend-storage-agnostic multi-datacenter rep
 
 At the moment, Eventuate doesn’t allow two or more processes to share a local event log. Instead, they must connect their local event logs to a replicated event log before being able to exchange events across process boundaries. Calliope won’t have this restriction and will allow processes to share a local event log. This can significantly reduce event replication overhead within a single datacenter, for example.
 
+## Explicit causality
+
+Calliope will not only allow applications to track potential causality with vector clocks but also support tracking of explicit causality i.e. application-defined causality. This is an important result from analyzing existing Eventuate applications where we found that causality relationships need to be tracked only between a very limited number of events. Compared to tracking potential causality this significantly reduces the amount of metadata that need to be transmitted and stored with events.
+
 ## Backwards compatibility
 
 Applications that want to continue using Eventuate’s actor API for event sourcing and event stream processing should use Calliope’s backwards compatibility module that will be implemented on top of the streaming API. This module will also provide stream converters to support interoperability between Eventuate and Calliope event logs.

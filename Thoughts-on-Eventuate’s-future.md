@@ -38,7 +38,7 @@ At the moment, Eventuate doesn’t allow two or more processes to share a local 
 
 ## Explicit causality
 
-Calliope will not only allow applications to track potential causality with vector clocks but also support tracking of explicit causality i.e. application-defined causality. This is an important result from analyzing existing Eventuate applications where we found that causality relationships need to be tracked only between a very limited number of events. Compared to tracking potential causality this significantly reduces the amount of metadata that need to be transmitted and stored with events.
+Calliope will not only allow applications to track potential causality with vector clocks but also support tracking of explicit causality i.e. application-defined causality. This is a consequence from analyzing existing Eventuate applications where we found that causality relationships need to be tracked only between a very limited number of events. Compared to tracking potential causality this significantly reduces the amount of metadata that need to be transmitted and stored with events.
 
 ## Backwards compatibility
 

@@ -2,7 +2,7 @@
 
 Calliope will include and extend the feature set of Eventuate 1.0. Its API and implementation will however be based on [Akka Streams](http://doc.akka.io/docs/akka/2.4/scala/stream/index.html). Events will be stored in [Apache Kafka](http://kafka.apache.org/) for event collaboration between processes and in pluggable archives for long-term persistence. Strong focus is on ease of use and better modularity. Calliope also aims to integrate well with applications that already use plain Apache Kafka for event stream processing. 
 
-The following subsections cover some goals of Calliope in more detail. Nevertheless, they should be regarded as preliminary and incomplete and should mainly serve as a basis for further discussions. The initial system model of Calliope will be described in a separate document, developed together with a [prototype](https://github.com/RBMHTechnology/calliope).
+The following subsections cover some goals of Calliope in more detail. Nevertheless, they should be regarded as preliminary and incomplete and should mainly serve as a basis for further discussions. The initial system model of Calliope will be described in a separate document.
 
 ## Better modularity 
 
